@@ -11,3 +11,4 @@ base64_encoded = base64.b64encode(byte_data)
 
 # Step 4: Convert bytes to a printable string
 print(base64_encoded.decode())
+
